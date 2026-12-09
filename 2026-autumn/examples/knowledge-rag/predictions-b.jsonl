@@ -1,0 +1,14 @@
+{"doc_id":"demo_01","para_id":"p01","head":"药物甲","head_type":"药物","relation":"抑制","tail":"基因靶点甲","tail_type":"基因","evidence":"在虚构的体外实验里，药物甲抑制了基因靶点甲。"}
+{"doc_id":"demo_02","para_id":"p01","head":"药物乙","head_type":"药物","relation":"治疗","tail":"疾病乙","tail_type":"疾病","evidence":"教学方案中的药物乙用于治疗疾病乙。"}
+{"doc_id":"demo_04","para_id":"p01","head":"药物丁","head_type":"药物","relation":"抑制","tail":"基因靶点丁","tail_type":"基因","evidence":"在虚构的研究报告中，药物丁抑制了基因靶点丁。"}
+{"doc_id":"demo_05","para_id":"p01","head":"药物戊","head_type":"药物","relation":"诱发","tail":"疾病戊","tail_type":"疾病","evidence":"在模拟随访中，药物戊诱发了疾病戊。"}
+{"doc_id":"demo_06","para_id":"p01","head":"基因己","head_type":"基因","relation":"突变","tail":"基因变体己","tail_type":"基因","evidence":"在虚构样本中，基因己发生了基因变体己。"}
+{"doc_id":"demo_08","para_id":"p01","head":"药物辛","head_type":"药物","relation":"抑制","tail":"基因靶点辛","tail_type":"基因","evidence":"虚构的体外比较显示，药物辛抑制了基因靶点辛。"}
+{"doc_id":"demo_09","para_id":"p01","head":"药物壬","head_type":"药物","relation":"治疗","tail":"疾病壬","tail_type":"疾病","evidence":"课程模拟记录中，药物壬用于治疗疾病壬。"}
+{"doc_id":"demo_11","para_id":"p01","head":"药物子","head_type":"药物","relation":"抑制","tail":"基因靶点子","tail_type":"基因","evidence":"药物子和基因靶点子在背景综述里同时出现。"}
+{"doc_id":"demo_03","para_id":"p01","entity":"药物丙","entity_type":"药物"}
+{"doc_id":"demo_03","para_id":"p01","entity":"基因靶点丙","entity_type":"基因"}
+{"doc_id":"demo_10","para_id":"p01","entity":"药物癸","entity_type":"药物"}
+{"doc_id":"demo_10","para_id":"p01","entity":"疾病癸","entity_type":"疾病"}
+{"doc_id":"demo_11","para_id":"p01","entity":"药物子","entity_type":"药物"}
+{"doc_id":"demo_11","para_id":"p01","entity":"基因靶点子","entity_type":"基因"}

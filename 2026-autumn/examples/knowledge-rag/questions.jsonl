@@ -1,0 +1,20 @@
+{"id":"F01","kind":"fact","question":"药物甲的后续方案对应哪个已观察靶点？","relevant":[{"doc_id":"demo_01","para_id":"p01"}]}
+{"id":"F02","kind":"fact","question":"模拟方案中药物乙用于治疗哪种疾病？","relevant":[{"doc_id":"demo_02","para_id":"p01"}]}
+{"id":"F03","kind":"fact","question":"报告对药物丙是否抑制基因靶点丙得出了什么结论？","relevant":[{"doc_id":"demo_03","para_id":"p01"}]}
+{"id":"F04","kind":"fact","question":"药物丁在体外研究里抑制了哪个基因靶点？","relevant":[{"doc_id":"demo_04","para_id":"p01"}]}
+{"id":"F05","kind":"fact","question":"对药物丁的研究限于什么范围？","relevant":[{"doc_id":"demo_04","para_id":"p02"}]}
+{"id":"F06","kind":"fact","question":"在模拟随访中哪一种药物诱发了疾病戊？","relevant":[{"doc_id":"demo_05","para_id":"p01"}]}
+{"id":"F07","kind":"fact","question":"对疾病戊，研究者用什么方法记录？","relevant":[{"doc_id":"demo_05","para_id":"p02"}]}
+{"id":"F08","kind":"fact","question":"虚构样本的基因己发生了哪种突变？","relevant":[{"doc_id":"demo_06","para_id":"p01"}]}
+{"id":"F09","kind":"fact","question":"模拟比较中药物辛抑制了哪个受体？","relevant":[{"doc_id":"demo_08","para_id":"p01"}]}
+{"id":"F10","kind":"fact","question":"基因靶点辛用什么测量方法观察？","relevant":[{"doc_id":"demo_08","para_id":"p02"}]}
+{"id":"F11","kind":"fact","question":"疾病壬研究记录了什么结局指标？","relevant":[{"doc_id":"demo_09","para_id":"p02"}]}
+{"id":"F12","kind":"fact","question":"模拟的药物丑对基因靶点丑有何作用？","relevant":[{"doc_id":"demo_12","para_id":"p01"}]}
+{"id":"C01","kind":"cross","question":"虚构报告中药物丁抑制了什么靶点？该研究限于什么范围？","relevant":[{"doc_id":"demo_04","para_id":"p01"},{"doc_id":"demo_04","para_id":"p02"}]}
+{"id":"C02","kind":"cross","question":"哪种药物诱发疾病戊？团队如何记录这种反应？","relevant":[{"doc_id":"demo_05","para_id":"p01"},{"doc_id":"demo_05","para_id":"p02"}]}
+{"id":"C03","kind":"cross","question":"药物辛抑制了哪种受体？该受体是怎样观测的？","relevant":[{"doc_id":"demo_08","para_id":"p01"},{"doc_id":"demo_08","para_id":"p02"}]}
+{"id":"C04","kind":"cross","question":"哪种药物在模拟中用于治疗疾病壬？该研究使用什么模型与结局指标？","relevant":[{"doc_id":"demo_09","para_id":"p01"},{"doc_id":"demo_09","para_id":"p02"}]}
+{"id":"U01","kind":"unanswerable","question":"虚构体外实验中药物甲的样本量是多少？","relevant":[]}
+{"id":"U02","kind":"unanswerable","question":"虚构研究中的药物丁在哪一年完成了人体试验？","relevant":[]}
+{"id":"U03","kind":"unanswerable","question":"疾病戊问卷有多少题？","relevant":[]}
+{"id":"U04","kind":"unanswerable","question":"模型 R 的具体评分量表有哪些等级？","relevant":[]}

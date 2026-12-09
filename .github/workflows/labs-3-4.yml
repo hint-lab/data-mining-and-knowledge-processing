@@ -1,0 +1,31 @@
+name: Lab 3 and 4 integration
+on:
+  push:
+    paths:
+      - 2026-autumn/lab_support.py
+      - 2026-autumn/examples/knowledge-rag/**
+      - 2026-autumn/exp03-medical-knowledge-extraction/**
+      - 2026-autumn/exp04-evidence-assisted-rag/**
+      - 2026-autumn/tests/**
+      - .github/workflows/labs-3-4.yml
+  pull_request:
+    paths:
+      - 2026-autumn/lab_support.py
+      - 2026-autumn/examples/knowledge-rag/**
+      - 2026-autumn/exp03-medical-knowledge-extraction/**
+      - 2026-autumn/exp04-evidence-assisted-rag/**
+      - 2026-autumn/tests/**
+      - .github/workflows/labs-3-4.yml
+permissions:
+  contents: read
+jobs:
+  offline-integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python 2026-autumn/exp03-medical-knowledge-extraction/test_lab.py -v
+      - run: python -m unittest discover -s 2026-autumn/tests -v
